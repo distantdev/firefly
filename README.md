@@ -76,4 +76,4 @@ Firefly uses Gaussian jitter between polls, tracks API rate-limit headers, and p
 
 ## License
 
-Private project. All rights reserved unless otherwise noted by the repository owner.
+MIT License. See [LICENSE](LICENSE).
