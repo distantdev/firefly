@@ -1,0 +1,10 @@
+services:
+  firefly-worker:
+    build: .
+    container_name: firefly-worker
+    restart: always
+    environment:
+      - DISCORD_BOT_TOKEN=${DISCORD_BOT_TOKEN}
+      - FIREFLY_DB_PATH=/app/data/firefly.db
+    volumes:
+      - ./data:/app/data

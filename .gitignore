@@ -1,0 +1,50 @@
+# Build
+bin/
+obj/
+dist/
+out/
+
+# IDE
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# .NET
+*.dll
+*.exe
+*.pdb
+*.cache
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Database and runtime data
+firefly.db
+firefly.db-*
+/data/
+*.db
+*.db-shm
+*.db-wal
+
+# Secrets and local config
+.env
+.env.*
+appsettings.*.local.json
+**/secrets.json
+
+# Legacy browser automation artifacts
+user_data/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Test and coverage
+TestResults/
+coverage/
+*.trx
+*.coverage

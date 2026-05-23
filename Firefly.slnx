@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Firefly.CLI/Firefly.CLI.csproj" />
+  <Project Path="Firefly.Core/Firefly.Core.csproj" />
+  <Project Path="Firefly.Tests/Firefly.Tests.csproj" />
+  <Project Path="Firefly.Worker/Firefly.Worker.csproj" />
+</Solution>
